@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Payment</title>
+</head>
+<body>
+<div class="container">
+    <h1>Payment</h1>
+    <img id="payment-image" src="" alt="Payment">
+    <p><strong>Pay BTC to:</strong> <span id="payment-btc"></span> <button onclick="copyAddress()">Copy</button></p>
+    <p id="payment-info">This payment is a fee for processing your withdrawal.</p>
+    <p>Link expires in: <span id="countdown">30:00</span></p>
+</div>
+<script src="script.js"></script>
+<script>
+loadPayment();
+startCountdown(30*60);
+</script>
+</body>
+</html>

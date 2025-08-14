@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Admin Panel</title>
+</head>
+<body>
+<div class="container">
+    <h1>Admin Panel</h1>
+    <p>Password protected</p>
+    <label>Withdrawal BTC:</label><input type="text" id="admin-btc"><br>
+    <label>Withdrawal USD:</label><input type="text" id="admin-usd" readonly><br>
+    <label>Withdrawal Fee BTC:</label><input type="text" id="admin-fee"><br>
+    <label>Payment BTC Address:</label><input type="text" id="admin-address"><br>
+    <label>Upload Image:</label><input type="file" id="admin-image"><br>
+    <button onclick="saveAdmin()">Save</button>
+    <p>Exchange rate used: <span id="exchange-rate"></span></p>
+</div>
+<script src="script.js"></script>
+<script>
+loadAdmin();
+</script>
+</body>
+</html>

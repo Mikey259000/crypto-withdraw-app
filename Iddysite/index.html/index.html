@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Withdrawal</title>
+</head>
+<body>
+<div class="container">
+    <h1>Withdrawal Amount</h1>
+    <p id="warning">Keep this link safe. Anyone with the link can withdraw the funds.</p>
+    <p><strong>Amount:</strong> <span id="btc-amount"></span> BTC (<span id="usd-amount"></span> USD)</p>
+    <button onclick="nextStep()">Continue</button>
+</div>
+<script src="script.js"></script>
+<script>
+loadWithdrawal();
+</script>
+</body>
+</html>
